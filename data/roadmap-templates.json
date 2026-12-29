@@ -1,0 +1,67 @@
+[
+  {
+    "id": "tpl-frontend",
+    "title": "Frontend Developer Foundations",
+    "field": "Software Development",
+    "durationWeeks": 12,
+    "description": "From semantic HTML to a deployed React project — the shortest honest path to a junior frontend portfolio.",
+    "milestones": [
+      { "title": "Master HTML, CSS and responsive layout", "description": "Rebuild three real page layouts from scratch without a framework.", "offsetDays": 14 },
+      { "title": "Learn JavaScript properly", "description": "Arrays, objects, DOM events, fetch and modules. Build two small apps.", "offsetDays": 35 },
+      { "title": "Learn React fundamentals", "description": "Components, props, state, effects and routing in one project.", "offsetDays": 63 },
+      { "title": "Ship a portfolio project", "description": "Deploy it, write a README explaining your decisions, and add it to your CV.", "offsetDays": 84 }
+    ]
+  },
+  {
+    "id": "tpl-data",
+    "title": "Data Analyst Starter",
+    "field": "Data & Analytics",
+    "durationWeeks": 10,
+    "description": "Spreadsheets, SQL and one dashboard project — the core of almost every entry-level analyst interview.",
+    "milestones": [
+      { "title": "Get fluent in spreadsheets", "description": "Formulas, pivot tables and clean charts on a real dataset.", "offsetDays": 14 },
+      { "title": "Learn SQL to join level", "description": "SELECT, WHERE, JOIN, GROUP BY and window functions.", "offsetDays": 35 },
+      { "title": "Learn Python for analysis", "description": "pandas and matplotlib on a dataset you actually care about.", "offsetDays": 56 },
+      { "title": "Build and present a dashboard", "description": "Answer three business questions and present the findings.", "offsetDays": 70 }
+    ]
+  },
+  {
+    "id": "tpl-ai",
+    "title": "Applied AI Foundations",
+    "field": "Artificial Intelligence",
+    "durationWeeks": 14,
+    "description": "Python, classical machine learning and one evaluated model you can explain out loud.",
+    "milestones": [
+      { "title": "Solidify Python and statistics", "description": "NumPy, pandas, probability and descriptive statistics.", "offsetDays": 21 },
+      { "title": "Complete an intro ML course", "description": "Train, validate and evaluate models with scikit-learn.", "offsetDays": 49 },
+      { "title": "Reproduce a paper or notebook", "description": "Take an existing result and reproduce it with your own code.", "offsetDays": 77 },
+      { "title": "Ship a small ML project", "description": "Dataset, model, evaluation and a written summary of limitations.", "offsetDays": 98 }
+    ]
+  },
+  {
+    "id": "tpl-cyber",
+    "title": "Cybersecurity Entry Path",
+    "field": "Cybersecurity",
+    "durationWeeks": 12,
+    "description": "Networking and Linux fundamentals, then guided labs until the command line feels normal.",
+    "milestones": [
+      { "title": "Learn networking basics", "description": "IP, DNS, HTTP, ports and how a request actually travels.", "offsetDays": 14 },
+      { "title": "Become comfortable in Linux", "description": "Files, permissions, processes, SSH and package management.", "offsetDays": 35 },
+      { "title": "Complete a beginner lab path", "description": "Finish Pre Security or Bandit and write up what you learned.", "offsetDays": 63 },
+      { "title": "Document a home lab", "description": "Set up an isolated environment and record the steps and findings.", "offsetDays": 84 }
+    ]
+  },
+  {
+    "id": "tpl-business",
+    "title": "Business Analyst Launch",
+    "field": "Business",
+    "durationWeeks": 10,
+    "description": "Analytical writing, spreadsheets and one end-to-end case study you can talk through in an interview.",
+    "milestones": [
+      { "title": "Sharpen spreadsheet and SQL skills", "description": "Build a model and query a dataset without hand-holding.", "offsetDays": 21 },
+      { "title": "Learn structured problem solving", "description": "Break a business question into a hypothesis tree and test it.", "offsetDays": 42 },
+      { "title": "Write one case study", "description": "A one-page analysis with a recommendation and its risks.", "offsetDays": 63 },
+      { "title": "Practise case interviews", "description": "Two mock sessions with feedback on structure and clarity.", "offsetDays": 70 }
+    ]
+  }
+]

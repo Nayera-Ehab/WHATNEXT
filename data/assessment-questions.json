@@ -1,0 +1,306 @@
+[
+  {
+    "id": "tech-basics",
+    "title": "Technical Skills Check",
+    "category": "Technical Skills",
+    "scoring": "skills",
+    "minutes": 5,
+    "description": "A short self-report across the technical foundations employers ask about most: web basics, programming, databases, tooling and problem solving.",
+    "disclaimer": "This is a self-report checklist for guidance only. It is not a certified technical evaluation.",
+    "questions": [
+      {
+        "id": "t1",
+        "text": "How comfortable are you writing semantic HTML and modern CSS layouts?",
+        "options": [
+          { "text": "I have not built a page yet", "score": 0, "skill": "HTML" },
+          { "text": "I can follow a tutorial and copy patterns", "score": 1, "skill": "HTML" },
+          { "text": "I can build a responsive page from a design", "score": 2, "skill": "HTML" },
+          { "text": "I build accessible, production-ready layouts", "score": 3, "skill": "HTML" }
+        ]
+      },
+      {
+        "id": "t2",
+        "text": "How would you describe your JavaScript ability?",
+        "options": [
+          { "text": "I have barely used it", "score": 0, "skill": "JavaScript" },
+          { "text": "I know variables, loops and functions", "score": 1, "skill": "JavaScript" },
+          { "text": "I work with arrays, objects, async and modules", "score": 2, "skill": "JavaScript" },
+          { "text": "I structure larger apps and debug unfamiliar code", "score": 3, "skill": "JavaScript" }
+        ]
+      },
+      {
+        "id": "t3",
+        "text": "What is your experience with relational databases and SQL?",
+        "options": [
+          { "text": "None", "score": 0, "skill": "SQL" },
+          { "text": "I have read about SELECT and WHERE", "score": 1, "skill": "SQL" },
+          { "text": "I can write joins and aggregations", "score": 2, "skill": "SQL" },
+          { "text": "I design schemas and optimise queries", "score": 3, "skill": "SQL" }
+        ]
+      },
+      {
+        "id": "t4",
+        "text": "How do you handle version control with Git?",
+        "options": [
+          { "text": "I have never used it", "score": 0, "skill": "Git" },
+          { "text": "I can commit and push with help", "score": 1, "skill": "Git" },
+          { "text": "I branch, resolve conflicts and open pull requests", "score": 2, "skill": "Git" },
+          { "text": "I manage history, reviews and release branches", "score": 3, "skill": "Git" }
+        ]
+      },
+      {
+        "id": "t5",
+        "text": "How well can you break down a complex problem into steps?",
+        "options": [
+          { "text": "I usually get stuck at the start", "score": 0, "skill": "Problem Solving" },
+          { "text": "I can solve it if someone outlines the steps", "score": 1, "skill": "Problem Solving" },
+          { "text": "I decompose problems and test my assumptions", "score": 2, "skill": "Problem Solving" },
+          { "text": "I choose between approaches and justify the trade-offs", "score": 3, "skill": "Problem Solving" }
+        ]
+      },
+      {
+        "id": "t6",
+        "text": "How comfortable are you consuming or building an API?",
+        "options": [
+          { "text": "I do not know what an API is", "score": 0, "skill": "APIs" },
+          { "text": "I have used fetch with a tutorial", "score": 1, "skill": "APIs" },
+          { "text": "I can integrate a REST API and handle errors", "score": 2, "skill": "APIs" },
+          { "text": "I design endpoints, auth and versioning", "score": 3, "skill": "APIs" }
+        ]
+      }
+    ],
+    "suggestedGoals": [
+      { "title": "Complete a responsive web project end to end", "category": "Technical Skills", "priority": "High" },
+      { "title": "Build and deploy a small API-backed app", "category": "Technical Skills", "priority": "Medium" },
+      { "title": "Practise SQL joins on a real dataset", "category": "Technical Skills", "priority": "Medium" }
+    ]
+  },
+  {
+    "id": "career-interests",
+    "title": "Career Interests Profile",
+    "category": "Career Interests",
+    "scoring": "fields",
+    "minutes": 4,
+    "description": "Six quick choices that reveal which kind of work gives you energy — useful for choosing a field rather than a job title.",
+    "disclaimer": "A lightweight preference exercise, not a validated psychometric instrument.",
+    "questions": [
+      {
+        "id": "c1",
+        "text": "Which task would you happily lose track of time doing?",
+        "options": [
+          { "text": "Building an interface people can use", "score": 1, "field": "Software Development" },
+          { "text": "Finding the story inside a messy dataset", "score": 1, "field": "Data & Analytics" },
+          { "text": "Making a system smarter or faster", "score": 1, "field": "Artificial Intelligence" },
+          { "text": "Sketching how something should look and feel", "score": 1, "field": "Design" }
+        ]
+      },
+      {
+        "id": "c2",
+        "text": "A team has a vague problem. What do you naturally do first?",
+        "options": [
+          { "text": "Ask what the numbers say", "score": 1, "field": "Data & Analytics" },
+          { "text": "Ask who the user is and what they need", "score": 1, "field": "Design" },
+          { "text": "Ask what could go wrong and how to secure it", "score": 1, "field": "Cybersecurity" },
+          { "text": "Ask what the business outcome is", "score": 1, "field": "Business" }
+        ]
+      },
+      {
+        "id": "c3",
+        "text": "Which compliment would mean the most to you?",
+        "options": [
+          { "text": "“That feature works flawlessly.”", "score": 1, "field": "Software Development" },
+          { "text": "“That insight changed our decision.”", "score": 1, "field": "Data & Analytics" },
+          { "text": "“That design made this obvious.”", "score": 1, "field": "Design" },
+          { "text": "“That model actually predicts well.”", "score": 1, "field": "Artificial Intelligence" }
+        ]
+      },
+      {
+        "id": "c4",
+        "text": "Which environment would you rather work in?",
+        "options": [
+          { "text": "A product team shipping weekly", "score": 1, "field": "Software Development" },
+          { "text": "A lab running experiments", "score": 1, "field": "Research" },
+          { "text": "A site where physical systems are built", "score": 1, "field": "Engineering" },
+          { "text": "A security operations room", "score": 1, "field": "Cybersecurity" }
+        ]
+      },
+      {
+        "id": "c5",
+        "text": "What would you most like to get better at this year?",
+        "options": [
+          { "text": "Writing code that others can maintain", "score": 1, "field": "Software Development" },
+          { "text": "Turning data into decisions", "score": 1, "field": "Data & Analytics" },
+          { "text": "Presenting and persuading", "score": 1, "field": "Business" },
+          { "text": "Designing clear, usable products", "score": 1, "field": "Design" }
+        ]
+      },
+      {
+        "id": "c6",
+        "text": "Which project would you start tomorrow if nobody stopped you?",
+        "options": [
+          { "text": "A tool that solves a daily annoyance", "score": 1, "field": "Software Development" },
+          { "text": "A dashboard tracking something I care about", "score": 1, "field": "Data & Analytics" },
+          { "text": "A visual identity for a small business", "score": 1, "field": "Design" },
+          { "text": "A hardware or energy experiment", "score": 1, "field": "Engineering" }
+        ]
+      }
+    ],
+    "suggestedGoals": [
+      { "title": "Choose a primary field and validate it with one project", "category": "Career", "priority": "High" },
+      { "title": "Talk to two people working in my chosen field", "category": "Career", "priority": "Medium" },
+      { "title": "Complete one beginner course in my chosen field", "category": "Education", "priority": "Medium" }
+    ]
+  },
+  {
+    "id": "professional-readiness",
+    "title": "Professional Readiness",
+    "category": "Professional Readiness",
+    "scoring": "skills",
+    "minutes": 4,
+    "description": "How ready are you for the practical side of applying — CV, portfolio, interviews, follow-ups and professional communication?",
+    "disclaimer": "Guidance only. Employers assess readiness differently.",
+    "questions": [
+      {
+        "id": "p1",
+        "text": "How current is your CV?",
+        "options": [
+          { "text": "I do not have one", "score": 0, "skill": "CV" },
+          { "text": "It exists but is outdated", "score": 1, "skill": "CV" },
+          { "text": "It is updated with projects and skills", "score": 2, "skill": "CV" },
+          { "text": "It is tailored per application and reviewed by someone", "score": 3, "skill": "CV" }
+        ]
+      },
+      {
+        "id": "p2",
+        "text": "Do you have a portfolio or public proof of your work?",
+        "options": [
+          { "text": "Nothing public yet", "score": 0, "skill": "Portfolio" },
+          { "text": "A GitHub or Behance with one or two items", "score": 1, "skill": "Portfolio" },
+          { "text": "A portfolio with three or more projects", "score": 2, "skill": "Portfolio" },
+          { "text": "A portfolio with write-ups explaining my decisions", "score": 3, "skill": "Portfolio" }
+        ]
+      },
+      {
+        "id": "p3",
+        "text": "How prepared do you feel for a technical or behavioural interview?",
+        "options": [
+          { "text": "I would not know where to start", "score": 0, "skill": "Interviews" },
+          { "text": "I have read advice but never practised", "score": 1, "skill": "Interviews" },
+          { "text": "I have practised with a friend or mock session", "score": 2, "skill": "Interviews" },
+          { "text": "I have interviewed and can tell my story clearly", "score": 3, "skill": "Interviews" }
+        ]
+      },
+      {
+        "id": "p4",
+        "text": "How do you handle follow-ups after applying?",
+        "options": [
+          { "text": "I usually forget", "score": 0, "skill": "Follow-up" },
+          { "text": "I remember some of them", "score": 1, "skill": "Follow-up" },
+          { "text": "I track deadlines and follow up politely", "score": 2, "skill": "Follow-up" },
+          { "text": "I keep a full pipeline with dates and notes", "score": 3, "skill": "Follow-up" }
+        ]
+      },
+      {
+        "id": "p5",
+        "text": "How comfortable are you writing a professional email in English?",
+        "options": [
+          { "text": "Not comfortable at all", "score": 0, "skill": "Professional Writing" },
+          { "text": "I manage with effort", "score": 1, "skill": "Professional Writing" },
+          { "text": "I write clearly and correctly", "score": 2, "skill": "Professional Writing" },
+          { "text": "I adapt tone for different audiences", "score": 3, "skill": "Professional Writing" }
+        ]
+      },
+      {
+        "id": "p6",
+        "text": "Do you have a LinkedIn or professional profile?",
+        "options": [
+          { "text": "No profile", "score": 0, "skill": "Networking" },
+          { "text": "A profile with little detail", "score": 1, "skill": "Networking" },
+          { "text": "A complete profile with skills and projects", "score": 2, "skill": "Networking" },
+          { "text": "I actively connect with people in my field", "score": 3, "skill": "Networking" }
+        ]
+      }
+    ],
+    "suggestedGoals": [
+      { "title": "Rewrite my CV for one specific role", "category": "Job Preparation", "priority": "High" },
+      { "title": "Publish three projects with short write-ups", "category": "Job Preparation", "priority": "Medium" },
+      { "title": "Run two mock interviews", "category": "Job Preparation", "priority": "Medium" }
+    ]
+  },
+  {
+    "id": "soft-skills",
+    "title": "Soft Skills Self-Check",
+    "category": "Soft Skills",
+    "scoring": "skills",
+    "minutes": 4,
+    "description": "A reflective check on communication, teamwork, time management and how you respond to feedback.",
+    "disclaimer": "A self-reflection tool. It is not a psychological or professional diagnosis.",
+    "questions": [
+      {
+        "id": "s1",
+        "text": "When you explain an idea, how does it usually land?",
+        "options": [
+          { "text": "People often ask me to repeat it", "score": 0, "skill": "Communication" },
+          { "text": "It lands if I have time to prepare", "score": 1, "skill": "Communication" },
+          { "text": "I structure it and check understanding", "score": 2, "skill": "Communication" },
+          { "text": "I adapt it to the audience and simplify fast", "score": 3, "skill": "Communication" }
+        ]
+      },
+      {
+        "id": "s2",
+        "text": "In a group project, what role do you usually take?",
+        "options": [
+          { "text": "I wait to be assigned work", "score": 0, "skill": "Teamwork" },
+          { "text": "I do my part quietly", "score": 1, "skill": "Teamwork" },
+          { "text": "I coordinate and keep others aligned", "score": 2, "skill": "Teamwork" },
+          { "text": "I unblock the team and handle conflict", "score": 3, "skill": "Teamwork" }
+        ]
+      },
+      {
+        "id": "s3",
+        "text": "How do you manage deadlines?",
+        "options": [
+          { "text": "I mostly work the night before", "score": 0, "skill": "Time Management" },
+          { "text": "I keep a rough mental list", "score": 1, "skill": "Time Management" },
+          { "text": "I plan backwards from the deadline", "score": 2, "skill": "Time Management" },
+          { "text": "I break work into sessions and track progress", "score": 3, "skill": "Time Management" }
+        ]
+      },
+      {
+        "id": "s4",
+        "text": "Someone critiques your work. What happens next?",
+        "options": [
+          { "text": "I take it personally", "score": 0, "skill": "Feedback" },
+          { "text": "I listen but rarely change anything", "score": 1, "skill": "Feedback" },
+          { "text": "I ask questions and revise", "score": 2, "skill": "Feedback" },
+          { "text": "I separate the signal from the noise and improve", "score": 3, "skill": "Feedback" }
+        ]
+      },
+      {
+        "id": "s5",
+        "text": "How do you cope when a plan falls apart?",
+        "options": [
+          { "text": "I freeze", "score": 0, "skill": "Adaptability" },
+          { "text": "I need time before I respond", "score": 1, "skill": "Adaptability" },
+          { "text": "I re-plan and communicate the change", "score": 2, "skill": "Adaptability" },
+          { "text": "I spot the alternative quickly and lead the pivot", "score": 3, "skill": "Adaptability" }
+        ]
+      },
+      {
+        "id": "s6",
+        "text": "How comfortable are you presenting to a group?",
+        "options": [
+          { "text": "I avoid it", "score": 0, "skill": "Presentation" },
+          { "text": "I can do it with notes and practice", "score": 1, "skill": "Presentation" },
+          { "text": "I present clearly and handle questions", "score": 2, "skill": "Presentation" },
+          { "text": "I enjoy it and can hold a room", "score": 3, "skill": "Presentation" }
+        ]
+      }
+    ],
+    "suggestedGoals": [
+      { "title": "Present one project to a group", "category": "Personal Development", "priority": "Medium" },
+      { "title": "Set up a weekly planning routine", "category": "Personal Development", "priority": "High" },
+      { "title": "Ask for feedback on one piece of work", "category": "Personal Development", "priority": "Low" }
+    ]
+  }
+]
